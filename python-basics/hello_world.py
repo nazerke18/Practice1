@@ -1,0 +1,5 @@
+print("Hello, World!")
+print("Welcome to Python")
+print(1 + 2)
+print("Python is easy")
+print(True)
